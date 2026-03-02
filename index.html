@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>8x8x8x8 RBX Launcher</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="launcher">
+      <header class="hero">
+        <h1>8x8x8x8 RBX Launcher</h1>
+        <p>Custom launcher controls for your Roblox look, sounds, and inputs.</p>
+        <button id="launchBtn" class="launch-btn">Launch Roblox</button>
+      </header>
+
+      <section class="panel-grid">
+        <article class="panel">
+          <h2>Mouse Cursor</h2>
+          <label for="cursorSelect">Cursor style</label>
+          <select id="cursorSelect">
+            <option value="default">Default</option>
+            <option value="crosshair">Crosshair</option>
+            <option value="pointer">Pointer</option>
+            <option value="move">Move</option>
+          </select>
+          <p class="hint">Choose a custom cursor style for the launcher preview.</p>
+        </article>
+
+        <article class="panel">
+          <h2>Client Buttons</h2>
+          <label for="buttonTheme">Button theme</label>
+          <select id="buttonTheme">
+            <option value="classic">Classic Roblox</option>
+            <option value="neon">Neon</option>
+            <option value="flat">Flat Modern</option>
+          </select>
+          <label class="inline">
+            <input id="roundedButtons" type="checkbox" checked />
+            Use rounded in-game buttons
+          </label>
+        </article>
+
+        <article class="panel">
+          <h2>Textures</h2>
+          <label for="texturePack">Texture preset</label>
+          <select id="texturePack">
+            <option value="default">Default Roblox</option>
+            <option value="clean">Clean FPS</option>
+            <option value="retro">Retro Pixel</option>
+            <option value="vibrant">Vibrant Shaderless</option>
+          </select>
+          <p class="hint">Apply texture packs to change visual style.</p>
+        </article>
+
+        <article class="panel">
+          <h2>Sound Control</h2>
+          <label class="inline">
+            <input id="muteToxic" type="checkbox" />
+            Mute unwanted in-game sounds
+          </label>
+          <label for="soundPack">Custom client sound pack</label>
+          <select id="soundPack">
+            <option value="none">None</option>
+            <option value="bass-boost">Bass Boost UI</option>
+            <option value="arcade">Arcade Clicks</option>
+            <option value="soft-minimal">Soft Minimal</option>
+          </select>
+        </article>
+      </section>
+
+      <section class="panel status-panel">
+        <h2>Current Profile</h2>
+        <ul id="summary"></ul>
+        <p id="statusMessage">Configure your launcher and click <strong>Launch Roblox</strong>.</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
